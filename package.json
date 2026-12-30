@@ -1,0 +1,15 @@
+{
+  "name": "escape-coop-serveur",
+  "version": "1.3.0",
+  "description": "Serveur relais (WebSocket) + hébergement de la version web d'Escape Coop",
+  "main": "serveur.js",
+  "scripts": {
+    "start": "node serveur.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
