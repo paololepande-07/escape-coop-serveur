@@ -1,4 +1,4 @@
-# Serveur Escape Coop — v2.0
+# Serveur Escape Coop — v3.0
 
 Ce dossier est **tout le site en ligne** du jeu :
 
@@ -12,4 +12,6 @@ Adresses une fois en ligne (remplace par le nom de ton service) :
 - le jeu : `https://escape-coop-xxx.onrender.com`
 - test du serveur : `https://escape-coop-xxx.onrender.com/sante` → affiche « ok »
 
-Voir la notice `Notice_v2.0.md` pour la mise en ligne pas à pas.
+- `CREDITS_v3.0.md` : les ressources gratuites utilisées et leurs licences.
+
+La mise en ligne pas à pas est dans la notice donnée à part (elle contient les solutions : ne la mets pas en ligne).
