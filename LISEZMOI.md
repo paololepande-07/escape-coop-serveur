@@ -1,4 +1,4 @@
-# Serveur Escape Coop — v3.1
+# Serveur Escape Coop — v3.2
 
 Ce dossier est **tout le site en ligne** du jeu :
 
